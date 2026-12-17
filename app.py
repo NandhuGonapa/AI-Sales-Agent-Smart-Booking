@@ -89,11 +89,13 @@ def get_stage_followup_prompt(state):
         return get_demo_time()
     elif stage == "collect_student_details":
         if state.get("student_name") is None:
-            return "నీ పేరు చెప్పు బ్రో, please."
+           return "Please tell me your name."
+
         elif state.get("student_mobile") is None:
-            return "నీ mobile number ఇవ్వండి బ్రో."
+           return "Please tell me your mobile number."
+
         else:
-            return "ఇది correct కాదా బ్రో? yes or no చెప్పు బ్రో."
+            return "Is this information correct? Please say yes or no."
     return get_after_answer()
 
 
